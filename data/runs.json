@@ -1,159 +1,5 @@
 [
  {
-  "time": "2026-10-01T11:38:08+00:00",
-  "sources": {
-   "academictransfer": {
-    "ok": true,
-    "count": 158,
-    "new": 11,
-    "seconds": 8.0
-   },
-   "adzuna": {
-    "ok": true,
-    "count": 0,
-    "new": 0,
-    "seconds": 0.0
-   },
-   "avl": {
-    "ok": true,
-    "count": 45,
-    "new": 1,
-    "seconds": 5.5
-   },
-   "eurofins": {
-    "ok": true,
-    "count": 172,
-    "new": 4,
-    "seconds": 3.6
-   },
-   "fondsen": {
-    "ok": true,
-    "count": 82,
-    "new": 4,
-    "seconds": 4.6
-   },
-   "greenjobs": {
-    "ok": true,
-    "count": 164,
-    "new": 10,
-    "seconds": 3.6
-   },
-   "groeneruimte": {
-    "ok": true,
-    "count": 23,
-    "new": 4,
-    "seconds": 4.4
-   },
-   "industry": {
-    "ok": true,
-    "count": 108,
-    "new": 2,
-    "seconds": 45.1
-   },
-   "jooble": {
-    "ok": true,
-    "count": 0,
-    "new": 0,
-    "seconds": 0.0
-   },
-   "knaw": {
-    "ok": true,
-    "count": 13,
-    "new": 1,
-    "seconds": 2.6
-   },
-   "leiden": {
-    "ok": true,
-    "count": 45,
-    "new": 8,
-    "seconds": 9.9
-   },
-   "lumc": {
-    "ok": true,
-    "count": 75,
-    "new": 2,
-    "seconds": 3.5
-   },
-   "nature_employers": {
-    "ok": true,
-    "count": 63,
-    "new": 1,
-    "seconds": 38.2
-   },
-   "naturecareers": {
-    "ok": true,
-    "count": 2,
-    "new": 0,
-    "seconds": 0.3
-   },
-   "sustainablejobs": {
-    "ok": true,
-    "count": 53,
-    "new": 3,
-    "seconds": 7.8
-   },
-   "umcu": {
-    "ok": true,
-    "count": 108,
-    "new": 2,
-    "seconds": 4.1
-   },
-   "uu": {
-    "ok": true,
-    "count": 45,
-    "new": 1,
-    "seconds": 1.5
-   },
-   "uva": {
-    "ok": true,
-    "count": 71,
-    "new": 3,
-    "seconds": 9.5
-   },
-   "wageningen_companies": {
-    "ok": true,
-    "count": 16,
-    "new": 0,
-    "seconds": 22.5
-   },
-   "werkenvoornederland": {
-    "ok": true,
-    "count": 420,
-    "new": 20,
-    "seconds": 53.5
-   },
-   "wur": {
-    "ok": true,
-    "count": 41,
-    "new": 3,
-    "seconds": 3.5
-   },
-   "euraxess": {
-    "ok": false,
-    "count": 0,
-    "new": 0,
-    "seconds": 2.5,
-    "error": "only 0 jobs (had 365); treating as partial, not closing any"
-   },
-   "werknl": {
-    "ok": true,
-    "count": 659,
-    "new": 176,
-    "seconds": 62.6
-   },
-   "werkzoeken": {
-    "ok": false,
-    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.werkzoeken.nl/vacatures/?reqtype=spa&reqrouter=vacancy&action=feed-page&what=genetica&where=&r=&filtered=0&pnr=3"
-   }
-  },
-  "new": 256,
-  "scored": 1451,
-  "errors": [
-   "euraxess",
-   "werkzoeken"
-  ]
- },
- {
   "time": "2026-10-02T11:07:35+00:00",
   "sources": {
    "academictransfer": {
@@ -9069,6 +8915,157 @@
   },
   "new": 12,
   "scored": 1263,
+  "errors": [
+   "fondsen",
+   "sustainablejobs",
+   "euraxess",
+   "werknl",
+   "werkzoeken"
+  ]
+ },
+ {
+  "time": "2026-11-30T16:56:21+00:00",
+  "sources": {
+   "academictransfer": {
+    "ok": true,
+    "count": 140,
+    "new": 3,
+    "seconds": 7.3
+   },
+   "adzuna": {
+    "ok": true,
+    "count": 0,
+    "new": 0,
+    "seconds": 0.0
+   },
+   "avl": {
+    "ok": true,
+    "count": 54,
+    "new": 3,
+    "seconds": 8.2
+   },
+   "eurofins": {
+    "ok": true,
+    "count": 183,
+    "new": 6,
+    "seconds": 0.6
+   },
+   "fondsen": {
+    "ok": false,
+    "error": "HTTPError: 404 Client Error: Not Found for url: https://fondsen.org/wp-json/wp/v2/job-listings?per_page=100&page=1"
+   },
+   "greenjobs": {
+    "ok": true,
+    "count": 164,
+    "new": 7,
+    "seconds": 3.9
+   },
+   "groeneruimte": {
+    "ok": true,
+    "count": 14,
+    "new": 0,
+    "seconds": 1.8
+   },
+   "industry": {
+    "ok": true,
+    "count": 69,
+    "new": 1,
+    "seconds": 59.2
+   },
+   "jooble": {
+    "ok": true,
+    "count": 0,
+    "new": 0,
+    "seconds": 0.0
+   },
+   "knaw": {
+    "ok": true,
+    "count": 11,
+    "new": 1,
+    "seconds": 3.1
+   },
+   "leiden": {
+    "ok": true,
+    "count": 53,
+    "new": 0,
+    "seconds": 4.8
+   },
+   "lumc": {
+    "ok": true,
+    "count": 88,
+    "new": 8,
+    "seconds": 9.6
+   },
+   "nature_employers": {
+    "ok": true,
+    "count": 44,
+    "new": 3,
+    "seconds": 37.5
+   },
+   "naturecareers": {
+    "ok": true,
+    "count": 1,
+    "new": 0,
+    "seconds": 0.5
+   },
+   "sustainablejobs": {
+    "ok": false,
+    "error": "HTTPError: 404 Client Error: Not Found for url: https://sustainablejobs.nl/wp-json/wp/v2/job-listings/?page=1&per_page=100"
+   },
+   "umcu": {
+    "ok": true,
+    "count": 106,
+    "new": 4,
+    "seconds": 6.3
+   },
+   "uu": {
+    "ok": true,
+    "count": 51,
+    "new": 2,
+    "seconds": 3.4
+   },
+   "uva": {
+    "ok": true,
+    "count": 43,
+    "new": 1,
+    "seconds": 2.6
+   },
+   "wageningen_companies": {
+    "ok": true,
+    "count": 19,
+    "new": 0,
+    "seconds": 26.2
+   },
+   "werkenvoornederland": {
+    "ok": true,
+    "count": 428,
+    "new": 29,
+    "seconds": 56.5
+   },
+   "wur": {
+    "ok": true,
+    "count": 43,
+    "new": 1,
+    "seconds": 3.7
+   },
+   "euraxess": {
+    "ok": false,
+    "count": 0,
+    "new": 0,
+    "seconds": 2.5,
+    "error": "only 0 jobs (had 535); treating as partial, not closing any"
+   },
+   "werknl": {
+    "ok": false,
+    "error": "CookieConflictError: There are multiple cookies with name, 'XSRF-TOKEN'"
+   },
+   "werkzoeken": {
+    "ok": false,
+    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.werkzoeken.nl/vacatures/?reqtype=spa&reqrouter=vacancy&action=feed-page&what=genetica&where=&r=&filtered=0&pnr=3"
+   }
+  },
+  "new": 69,
+  "scored": 1254,
   "errors": [
    "fondsen",
    "sustainablejobs",

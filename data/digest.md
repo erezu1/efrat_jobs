@@ -1,19 +1,19 @@
+## 🆕 2 new matches
+
+- **[9/10] [Research Analist Biomarkers en Moleculaire Oncologie](https://www.werkenbijavl.nl/vacatures/research-analist-biomarkers-en-moleculaire-oncologie/)** — Netherlands Cancer Institute – Antoni van Leeuwenhoek — deadline 14/12/2026
+  Research Analist Biomarkers en Moleculaire Oncologie Solliciteren Research Analist Biomarkers en Moleculaire Oncologie 36 € 3.228 - € 4.346 mbo medium ervaren Sluitingsdatum: 14 dec.
+- **[6/10] [Promovendus Gynaecologie](https://www.lumc.nl/over-het-lumc/werken-bij/vacatures/e-26-cv-jr-47-promovendus-gynaecologie/)** — LUMC — Gynaecologie — deadline 13/12/2026
+  Je hebt nog 14 dag(en) om te solliciteren Waarom reageert de ene tumor goed op een behandeling, terwijl een andere tumor resistent is of terugkomt? Deze vraag staat centraal in jouw onderzoek als promovendus…
 
 ## ⏰ Deadlines coming up
 
-- **[7/10] [Research Assistant – Genetic engineering of acetogens](https://www.academictransfer.com/en/jobs/365409/research-assistant-genetic-engineering-of-acetogens/)** — Wageningen University & Research — deadline 30/11/2026 (**1 day left**)
-  We are seeking an enthusiastic and motivated Research Assistant to help engineer acetogenic bacteria for the conversion of CO and CO2 into valuable products.
-- **[7/10] [PhD Researcher in Legal and ethical perspectives in data-driven technologies in healthcare](https://www.academictransfer.com/en/jobs/365511/phd-researcher-in-legal-and-ethical-perspectives-in-data-driven-technologies-in-healthcare/)** — UvA — deadline 30/11/2026 (**1 day left**)
-  We are inviting prospective researchers to apply for a PhD position led by Dr. Mahsa Shabani.
-- **[7/10] [PhD position in human liver organoid modelling](https://euraxess.ec.europa.eu/jobs/470083)** — Prinses Máxima Centrum — deadline 30/11/2026 (**1 day left**)
-  We are seeking a highly ambitious and enthusiastic PhD candidate to join the Artegiani & Hendriks group.
-- **[6/10] [Onderzoeks- en Onderwijsmedewerker Plant-Microbe Interacties](https://www.academictransfer.com/en/jobs/365390/onderzoeks-en-onderwijsmedewerker-plant-microbe-interacties/)** — Universiteit Utrecht — deadline 30/11/2026 (**1 day left**)
-  Heb jij een passie voor biologie, moleculaire technieken en plant-microbe interacties? Of heb je al ervaring in een lab en wil je je verder ontwikkelen? Bij de onderzoeksgroep Plant-Microbe Interactions van de…
-- **[6/10] [Unflappable Laboratory Technician](https://www.academictransfer.com/en/jobs/365729/unflappable-laboratory-technician/)** — Universiteit Leiden — deadline 30/11/2026 (**1 day left**)
-  The isolation and identification of valuable compounds are at the heart of natural products research.
-- **[6/10] [Bio-informaticus/Data Engineering](https://www.werkenvoornederland.nl/vacatures/bio-informaticus-data-engineering-NFI-2026-3379)** — Nederlands Forensisch Instituut — deadline 30/11/2026 (**1 day left**)
-  Dit ga je doen Hoe kan de informatie uit forensisch onderzoek aan planten, dieren en micro-organismen door het Nederlands Forensisch Instituut effectief worden gebruikt binnen strafrechtelijk onderzoek? Dat is dé vraag…
-- **[6/10] [PhD Position Biomolecular Ultrasound Imaging](https://www.academictransfer.com/en/jobs/365701/phd-position-biomolecular-ultrasound-imaging/)** — TU Delft — deadline 02/12/2026 (**3 days left**)
-  Advance biomolecular ultrasound imaging and enable new non-invasive ways to observe and understand the cellular activity in living biological tissues.
+- **[8/10] [PhD student - Traumatic Brain Injury](https://www.academictransfer.com/en/jobs/364479/phd-student-traumatic-brain-injury/)** — KNAW — deadline 01/12/2026 (**1 day left**)
+  Team A PhD position is available in the Neurogenesis & Neurodegeneration group at the Netherlands Institute for Neuroscience in Amsterdam.
+- **[8/10] [Analyst in PCR Diagnostics for Animal Diseases](https://www.wur.nl/en/vacancy/analyst-pcr-diagnostics-animal-diseases)** — Wageningen University & Research — Wageningen Bioveterinary Research — deadline 01/12/2026 (**1 day left**)
+  Analyst in PCR Diagnostics for Animal Diseases Your job Have you completed an MLO or HLO degree and are you ready for a new challenge as a Laboratory Analyst in a PCR laboratory within an inspiring and dynamic…
+- **[6/10] [Analyst Bacterial Animal Diseases](https://www.wur.nl/en/vacancy/analyst-bacterial-animal-diseases)** — Wageningen University & Research — Wageningen Bioveterinary Research — deadline 01/12/2026 (**1 day left**)
+  Analyst Bacterial Animal Diseases Your job Have you completed an MLO or HLO degree and are you ready for a new challenge as a Laboratory Analyst – Bacterial Animal Diseases in an inspiring and dynamic environment? Would…
+- **[9/10] [PhD position: Visualization and comparison of pangenomes](https://www.academictransfer.com/en/jobs/365736/phd-position-visualization-and-comparison-of-pangenomes/)** — Wageningen University & Research — deadline 03/12/2026 (**3 days left**)
+  Are you interested in bioinformatics or computational genomics and are you curious and eager to learn more about comparative genomics? Do you have a background in bioinformatics, computer science, or statistical…
 
 Full list: https://erezu1.github.io/efrat_jobs/
