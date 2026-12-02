@@ -1,19 +1,19 @@
-## 🆕 2 new matches
+## 🆕 4 new matches
 
-- **[9/10] [Research Analist Biomarkers en Moleculaire Oncologie](https://www.werkenbijavl.nl/vacatures/research-analist-biomarkers-en-moleculaire-oncologie/)** — Netherlands Cancer Institute – Antoni van Leeuwenhoek — deadline 14/12/2026
-  Research Analist Biomarkers en Moleculaire Oncologie Solliciteren Research Analist Biomarkers en Moleculaire Oncologie 36 € 3.228 - € 4.346 mbo medium ervaren Sluitingsdatum: 14 dec.
-- **[6/10] [Promovendus Gynaecologie](https://www.lumc.nl/over-het-lumc/werken-bij/vacatures/e-26-cv-jr-47-promovendus-gynaecologie/)** — LUMC — Gynaecologie — deadline 13/12/2026
-  Je hebt nog 14 dag(en) om te solliciteren Waarom reageert de ene tumor goed op een behandeling, terwijl een andere tumor resistent is of terugkomt? Deze vraag staat centraal in jouw onderzoek als promovendus…
+- **[9/10] [PhD in Real-Time Tracking of Type III CRISPR-Cas in Living Cells](https://www.academictransfer.com/en/jobs/365969/phd-in-real-time-tracking-of-type-iii-crispr-cas-in-living-cells/)** — Wageningen University & Research — deadline 21/12/2026
+  The Laboratory of Biophysics (Wageningen University & Research) is looking for a curiosity-driven PhD candidate to join the project “Selfless by Design: Real-Time Tracking of Type III CRISPR-Cas in Living Cells” that…
+- **[8/10] [PhD student antiviral humoral immunity](https://www.academictransfer.com/en/jobs/366014/phd-student-antiviral-humoral-immunity/)** — Amsterdam UMC — deadline 17/12/2026
+  As a PhD student in the van Gils group, you will study human B cell and antibody responses against (re)emerging viruses, including high-risk pathogens, with the ultimate aim of developing novel preventive and…
+- **[8/10] [PhD in Bird migration over sea](https://werkenbij.uva.nl/en/vacancies/phd-in-bird-migration-over-sea-netherlands-15685)** — University of Amsterdam — Faculty of Science — deadline 07/01/2027
+  €3,204 - €4,051; Master's; 38 hours About the position As offshore wind farms are built for the transition to renewable energy, the North Sea is changing.
+- **[7/10] [PhD position in 3D-bioprinting and organ-on-chip models for COPD treatments](https://www.academictransfer.com/en/jobs/365990/phd-position-in-3d-bioprinting-and-organ-on-chip-models-for-copd-treatments/)** — University Medical Center Groningen (UMCG) — deadline 13/01/2027
+  We are looking for a motivated, enthusiastic PhD-student with a research-oriented mind, who is able to independently set up and carry out experiments.
 
 ## ⏰ Deadlines coming up
 
-- **[8/10] [PhD student - Traumatic Brain Injury](https://www.academictransfer.com/en/jobs/364479/phd-student-traumatic-brain-injury/)** — KNAW — deadline 01/12/2026 (**1 day left**)
-  Team A PhD position is available in the Neurogenesis & Neurodegeneration group at the Netherlands Institute for Neuroscience in Amsterdam.
-- **[8/10] [Analyst in PCR Diagnostics for Animal Diseases](https://www.wur.nl/en/vacancy/analyst-pcr-diagnostics-animal-diseases)** — Wageningen University & Research — Wageningen Bioveterinary Research — deadline 01/12/2026 (**1 day left**)
-  Analyst in PCR Diagnostics for Animal Diseases Your job Have you completed an MLO or HLO degree and are you ready for a new challenge as a Laboratory Analyst in a PCR laboratory within an inspiring and dynamic…
-- **[6/10] [Analyst Bacterial Animal Diseases](https://www.wur.nl/en/vacancy/analyst-bacterial-animal-diseases)** — Wageningen University & Research — Wageningen Bioveterinary Research — deadline 01/12/2026 (**1 day left**)
-  Analyst Bacterial Animal Diseases Your job Have you completed an MLO or HLO degree and are you ready for a new challenge as a Laboratory Analyst – Bacterial Animal Diseases in an inspiring and dynamic environment? Would…
-- **[9/10] [PhD position: Visualization and comparison of pangenomes](https://www.academictransfer.com/en/jobs/365736/phd-position-visualization-and-comparison-of-pangenomes/)** — Wageningen University & Research — deadline 03/12/2026 (**3 days left**)
-  Are you interested in bioinformatics or computational genomics and are you curious and eager to learn more about comparative genomics? Do you have a background in bioinformatics, computer science, or statistical…
+- **[6/10] [PhD Position Biomolecular Ultrasound Imaging](https://www.academictransfer.com/en/jobs/365701/phd-position-biomolecular-ultrasound-imaging/)** — TU Delft — deadline 02/12/2026 (**1 day left**)
+  Advance biomolecular ultrasound imaging and enable new non-invasive ways to observe and understand the cellular activity in living biological tissues.
+- **[7/10] [PhD Position: Ecology of Waterway Management](https://www.academictransfer.com/en/jobs/365584/phd-position-ecology-of-waterway-management/)** — Radboud Universiteit — deadline 04/12/2026 (**3 days left**)
+  We have five positions available on the new BALANS project in the Netherlands: three PhD positions (at Radboud University (RU), the University of Groningen (RUG) and FLORON/RAVON respectively), one 4-year postdoctoral…
 
 Full list: https://erezu1.github.io/efrat_jobs/
