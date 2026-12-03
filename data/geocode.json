@@ -1001,6 +1001,7 @@
 52.1225,
 5.3177
 ],
+"kampala": null,
 "kampen": [
 52.5559,
 5.9033
@@ -1602,6 +1603,10 @@
 52.9779,
 6.5616
 ],
+"san francisco": [
+52.3752,
+4.9009
+],
 "san jose": null,
 "santiago de chile": null,
 "sassenheim": [
@@ -1871,6 +1876,10 @@
 "utrecht": [
 52.0907,
 5.1216
+],
+"utrecht - kromhoutkazerne": [
+52.0815,
+5.149
 ],
 "utrecht en den haag": null,
 "utrecht en zwolle": null,
