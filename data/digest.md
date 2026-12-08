@@ -1,19 +1,15 @@
-## 🆕 5 new matches
+## 🆕 3 new matches
 
-- **[7/10] [Management assistent](https://www.academictransfer.com/en/jobs/366205/management-assistent/)** — Wageningen University & Research — deadline 03/01/2027
-  Wil jij het organisatorische hart zijn van een internationale onderzoeksgroep op het gebied van mariene dierecologie? Als Managementassistent van de Marine Animal Ecology Group zorg je ervoor dat de leerstoelhouder,…
-- **[7/10] [Management assistant](https://www.academictransfer.com/en/jobs/366204/management-assistant/)** — Wageningen University & Research — deadline 03/01/2027
-  Do you want to be the organizational heart of an international marine research group? As Management Assistant of the Marine Animal Ecology Group, you keep our chair holder, staff and PhD candidates running smoothly,…
-- **[7/10] [Management assistant](https://www.wur.nl/en/vacancy/management-assistant-1)** — Wageningen University & Research — Marine Animal Ecology (MAE) — deadline 04/01/2027
-  Management assistant Your job Do you want to be the organizational heart of an international marine research group? As Management Assistant of the Marine Animal Ecology Group, you keep our chair holder, staff and PhD…
-- **[6/10] [PhD Candidate in Ecology - Cyclic Water-Level Management in the Oostvaardersplassen](https://www.academictransfer.com/en/jobs/366195/phd-candidate-in-ecology-cyclic-water-level-management-in-the-oostvaardersplassen/)** — UvA — deadline 03/01/2027
-  Would you like to explore how fluctuating water levels can help restore clay marshes? Can you combine field measurements and experiments with ecological theory to tackle challenging nature restoration measures? The…
-- **[6/10] [Onderzoeksmedewerker DNA-profilering](https://www.werkenvoornederland.nl/vacatures/onderzoeksmedewerker-dna-profilering-NFI-2026-8562)** — Nederlands Forensisch Instituut — deadline 04/01/2027
-  Dit ga je doen Wil jij een bijdrage leveren aan het oplossen van misdrijven, ben je geïnteresseerd in DNA-onderzoek, analytisch sterk en werk je graag in een geautomatiseerd forensisch laboratorium? Wordt dan…
+- **[8/10] [Promovendus mitochondriële disfunctie en aorta-aneurysma's](https://www.academictransfer.com/en/jobs/366226/promovendus-mitochondriele-disfunctie-en-aorta-aneurysmas/)** — Amsterdam UMC — deadline 22/12/2026
+  Elk jaar overlijden mensen aan een ruptuur van een aorta-aneurysma: een levensbedreigende verwijding van de grote lichaamsslagader.
+- **[8/10] [Promovendus Antilichaam-gemedieerde Auto-immuniteit](https://www.lumc.nl/over-het-lumc/werken-bij/vacatures/d-27-mr-dj-05-promovendus-antilichaam-gemedieerde-auto-immuniteit/)** — LUMC — Humane Genetica — deadline 21/12/2026
+  Je hebt nog 14 dag(en) om te solliciteren Waarom veroorzaken autoantilichamen bij de ene patiënt ernstigere ziekteverschijnselen dan bij de andere? Bij het LUMC onderzoek je als promovendus antilichaam-gemedieerde…
+- **[6/10] [PhD position in vasculature-on-chip with programmable wall stiffness for testing endovascular materials](https://www.academictransfer.com/en/jobs/366005/phd-position-in-vasculature-on-chip-with-programmable-wall-stiffness-for-testing-endovascular-materials/)** — University of Groningen — deadline 12/01/2027
+  Are you fascinated by how 3D printing can be used to build living models of human tissue? Would you like to create a blood vessel on a chip whose stiffness can be changed on demand, and use it to test the next…
 
 ## ⏰ Deadlines coming up
 
-- **[9/10] [Research Analist Biomarkers en Moleculaire Oncologie](https://www.werkenbijavl.nl/vacatures/research-analist-biomarkers-en-moleculaire-oncologie/)** — Netherlands Cancer Institute – Antoni van Leeuwenhoek — deadline 14/12/2026 (**7 days left**)
-  Research Analist Biomarkers en Moleculaire Oncologie Solliciteren Research Analist Biomarkers en Moleculaire Oncologie 36 € 3.228 - € 4.346 mbo medium ervaren Sluitingsdatum: 14 dec.
+- **[10/10] [PhD Position in Neuroimaging, LLM, Genetics and Cross-species comparison](https://www.academictransfer.com/en/jobs/365035/phd-position-in-neuroimaging-llm-genetics-and-cross-species-comparison/)** — Vrije Universiteit Amsterdam — deadline 15/12/2026 (**7 days left**)
+  Do you enjoy working with complex neuroimaging data, large datasets and computational methods? Do you want to work at the intersection of genetics, neuroimaging, neuroscience, neurodiversity and cross-species analyses?…
 
 Full list: https://erezu1.github.io/efrat_jobs/
