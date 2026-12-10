@@ -1381,6 +1381,10 @@
 52.7553,
 6.7195
 ],
+"oosterhout": [
+51.6322,
+4.863
+],
 "oosterhout gld": [
 51.8766,
 5.8245
@@ -1635,6 +1639,10 @@
 52.2246,
 4.5199
 ],
+"schaarsbergen": [
+52.0209,
+5.8728
+],
 "schagen": [
 52.7882,
 4.7414
@@ -1651,6 +1659,10 @@
 "schiedam": [
 51.9172,
 4.4019
+],
+"schiermonnikoog": [
+53.4788,
+6.2038
 ],
 "schijndel": [
 51.6177,
@@ -1913,6 +1925,10 @@
 "utrecht gvr 200": null,
 "utrecht kromhout kazerne": null,
 "utrecht of den helder": null,
+"utrecht/den haag": [
+52.099,
+4.2969
+],
 "valkenburg zh": [
 52.1594,
 4.4437
