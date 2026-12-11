@@ -25,6 +25,7 @@
 6.7741
 ],
 "2 locations": null,
+"= werklocatie": null,
 "= woonplaats": [
 52.2067,
 6.8903
@@ -1357,6 +1358,10 @@
 52.337,
 6.1108
 ],
+"olterterp": [
+53.0659,
+6.1012
+],
 "omgeving friesland": [
 52.9178,
 5.4897
@@ -1635,6 +1640,10 @@
 ],
 "san jose": null,
 "santiago de chile": null,
+"sao paulo": [
+52.3941,
+5.2808
+],
 "sassenheim": [
 52.2246,
 4.5199
