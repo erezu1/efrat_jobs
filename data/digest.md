@@ -1,4 +1,4 @@
-## 🆕 5 new matches
+## 🆕 6 new matches
 
 - **[10/10] [Two PhD positions in quantitative genetics of infectious disease transmission](https://www.academictransfer.com/en/jobs/366415/two-phd-positions-in-quantitative-genetics-of-infectious-disease-transmission/)** — Wageningen University & Research — deadline 06/01/2027
   We are looking for two PhD candidates on quantitative genetics of infectious disease transmission.
@@ -10,6 +10,8 @@
   Research in our lab has shown that genetic risk factors for Alzheimer’s disease, including APOE and CLU, cause fats to accumulate inside astrocytes.
 - **[6/10] [MT lid Natuurmonitoring, rapportage en evaluatie](https://www.werkenvoornederland.nl/vacatures/mt-lid-natuurmonitoring-rapportage-en-evaluatie-LVVN-2026-6511)** — Ministerie van Landbouw, Visserij, Voedselzekerheid en Natuur — deadline 06/01/2027
   Dit ga je doen Opgave De directie Natuur en Biodiversiteit is beleidsverantwoordelijk voor de integrale en strategische sturing op het natuurbeleid, inclusief de europese en internationale kaders en verplichtingen.
+- **[6/10] [Analist Medische Microbiologie](https://www.lumc.nl/over-het-lumc/werken-bij/vacatures/b-27-ab-ll-09-analist-medische-microbiologie/)** — LUMC — LUCID Medische Microbiologie & Infectiepreventie — deadline 15/01/2027
+  Je hebt nog 31 dag(en) om te solliciteren Elke dag nieuwe ontdekkingen, werken met de nieuwste technieken en jezelf blijven ontwikkelen binnen verschillende specialisaties, dat is werken als analist medische…
 
 ## ⏰ Deadlines coming up
 
