@@ -1,4 +1,8 @@
 {
+"'s gravenhage": [
+52.08,
+4.3113
+],
 "'s hertogenbosch": [
 51.6889,
 5.3031
@@ -1028,6 +1032,7 @@
 51.568,
 3.7017
 ],
+"katlijk en giekerk": null,
 "katwijk zh": [
 52.1899,
 4.4146
@@ -1951,6 +1956,10 @@
 "utrecht - kromhoutkazerne": [
 52.0815,
 5.149
+],
+"utrecht croeselaan 14": [
+52.0871,
+5.1079
 ],
 "utrecht en assen": null,
 "utrecht en den haag": null,
