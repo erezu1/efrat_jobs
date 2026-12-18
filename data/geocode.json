@@ -299,6 +299,10 @@
 51.5891,
 5.3158
 ],
+"brabant": [
+51.6018,
+5.4441
+],
 "brabant en limburg": [
 51.5249,
 5.484
@@ -1385,6 +1389,7 @@
 ],
 "omgeving giessenburg": null,
 "omgeving gorichem - waardenburg": null,
+"omgeving holwerd": null,
 "omgeving overijssel": null,
 "omgeving spijkerboor": null,
 "ooltgensplaat": [
@@ -1889,6 +1894,10 @@
 4.3113
 ],
 "the sharing group": null,
+"thuis": [
+51.9679,
+5.6657
+],
 "tiel": [
 51.8874,
 5.4373
