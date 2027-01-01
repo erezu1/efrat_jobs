@@ -1,21 +1,25 @@
 
 ## ⏰ Deadlines coming up
 
-- **[10/10] [Analist Developmental, Stem Cell and Cancer Biology](https://werkenbij.uva.nl/vacatures/analist-developmental-stem-cell-and-cancer-biology-netherlands-15676)** — University of Amsterdam — Faculteit der Natuurw., Wiskunde & Informatica — deadline 03/01/2027 (**3 days left**)
-  Lever jij graag een ondersteunende bijdrage aan fundamenteel onderzoek in de levenswetenschappen? Vind je het niet alleen leuk om experimenten te doen, maar zet je jouw organisatorische vaardigheden ook graag in om…
-- **[7/10] [Management assistant](https://www.academictransfer.com/en/jobs/366204/management-assistant/)** — Wageningen University & Research — deadline 03/01/2027 (**3 days left**)
-  Do you want to be the organizational heart of an international marine research group? As Management Assistant of the Marine Animal Ecology Group, you keep our chair holder, staff and PhD candidates running smoothly,…
-- **[7/10] [Management assistent](https://www.academictransfer.com/en/jobs/366205/management-assistent/)** — Wageningen University & Research — deadline 03/01/2027 (**3 days left**)
-  Wil jij het organisatorische hart zijn van een internationale onderzoeksgroep op het gebied van mariene dierecologie? Als Managementassistent van de Marine Animal Ecology Group zorg je ervoor dat de leerstoelhouder,…
-- **[6/10] [PhD Candidate in Ecology - Cyclic Water-Level Management in the Oostvaardersplassen](https://www.academictransfer.com/en/jobs/366195/phd-candidate-in-ecology-cyclic-water-level-management-in-the-oostvaardersplassen/)** — UvA — deadline 03/01/2027 (**3 days left**)
-  Would you like to explore how fluctuating water levels can help restore clay marshes? Can you combine field measurements and experiments with ecological theory to tackle challenging nature restoration measures? The…
-- **[10/10] [USEQ Lab technician with focus on single cell sequencing (10X)](https://www.academictransfer.com/en/jobs/365903/useq-lab-technician-with-focus-on-single-cell-sequencing-10x/)** — UMC Utrecht — deadline 07/01/2027 (**7 days left**)
-  Research; 32 - 36 uur; €3.171 - €4.492 We are looking for a research technician / operator to become responsible for our single cell sequencing workflow, with a focus on the 10X Chromium platform.
-- **[10/10] [PhD Candidate – Ribosome Dynamics and Cell Fate (Silva Lab)](https://www.academictransfer.com/en/jobs/366602/phd-candidate-ribosome-dynamics-and-cell-fate-silva-lab/)** — UMC Utrecht — deadline 07/01/2027 (**7 days left**)
-  Your project will address how impaired ribosome function triggers the activation of a fetal-like program in intestinal stem cells, and how changes in cellular metabolism connect the two.
-- **[8/10] [PhD in Bird migration over sea](https://www.academictransfer.com/en/jobs/366025/phd-in-bird-migration-over-sea/)** — UvA — deadline 07/01/2027 (**7 days left**)
-  €3,204 - €4,051; Master's; 38 hours About the position As offshore wind farms are built for the transition to renewable energy, the North Sea is changing.
-- **[7/10] [PhD student - Ecological Niche Modelling and Landscape Requirements for Crop Pollinators in the Brazilian Cerrado](https://www.naturalis.nl/en/about-us/job-opportunities/phd-student-ecological-niche-modelling-and-landscape-requirements-for)** — Naturalis Biodiversity Center — deadline 07/01/2027 (**7 days left**)
-  As aPhD student ... You will find yourself in a unique research environment, inspired by passionate scientists from a wide range of disciplines (e.g., taxonomy, evolution, ecology and geology).
+- **[10/10] [Analyst in Fish and Shellfish Diseases](https://www.academictransfer.com/en/jobs/365887/analyst-in-fish-and-shellfish-diseases/)** — Wageningen University & Research — deadline 04/01/2027 (**3 days left**)
+  Discover the world beneath the water. Use your expertise to contribute to healthy fish, shellfish and crustaceans.
+- **[9/10] [Researcher Microbiome Bioinformatician](https://www.academictransfer.com/en/jobs/366129/researcher-microbiome-bioinformatician/)** — Wageningen University & Research — deadline 04/01/2027 (**3 days left**)
+  Researcher Microbiome Bioinformatician Your job Are you an accomplished professional and passionate researcher who always aims for sustainable health solutions? Are you fascinated by the human microbiome in all its…
+- **[9/10] [Junior Lecturer in Biology and Animal Sciences](https://www.academictransfer.com/en/jobs/366369/junior-lecturer-in-biology-and-animal-sciences/)** — Wageningen University & Research — deadline 04/01/2027 (**3 days left**)
+  Why do animals work the way they do, and how did evolution shape their bodies to do it? Within the Experimental Zoology Group (EZO) of Wageningen University & Research (WUR), we study how animals function in their…
+- **[7/10] [Junior Researcher Bacteriology (HBO)|Laboratory Technician](https://www.academictransfer.com/en/jobs/366512/junior-researcher-bacteriology-hbolaboratory-technician/)** — Wageningen University & Research — deadline 04/01/2027 (**3 days left**)
+  Discover what bacteria do in the complex interplay between humans, animals, and health. Help improve our understanding of infectious diseases and contribute to their prevention and control.
+- **[7/10] [Management assistant](https://www.wur.nl/en/vacancy/management-assistant-1)** — Wageningen University & Research — Marine Animal Ecology (MAE) — deadline 04/01/2027 (**3 days left**)
+  Management assistant Your job Do you want to be the organizational heart of an international marine research group? As Management Assistant of the Marine Animal Ecology Group, you keep our chair holder, staff and PhD…
+- **[6/10] [Onderzoeker wateroverdraagbare infectieziekten](https://www.werkenvoornederland.nl/vacatures/onderzoeker-wateroverdraagbare-infectieziekten-RIVM-2026-1352)** — RIVM — deadline 04/01/2027 (**3 days left**)
+  Dit ga je doen Je houd je bezig met één van de belangrijkste voorwaarden voor een goede gezondheid en een mensenrecht; veilig drinkwater en goede sanitaire voorzieningen.
+- **[6/10] [Onderzoeksmedewerker DNA-profilering](https://www.werkenvoornederland.nl/vacatures/onderzoeksmedewerker-dna-profilering-NFI-2026-8562)** — Nederlands Forensisch Instituut — deadline 04/01/2027 (**3 days left**)
+  Dit ga je doen Wil jij een bijdrage leveren aan het oplossen van misdrijven, ben je geïnteresseerd in DNA-onderzoek, analytisch sterk en werk je graag in een geautomatiseerd forensisch laboratorium? Wordt dan…
+- **[7/10] [PhD Student Bacteriële Immuniteit](https://www.lumc.nl/over-het-lumc/werken-bij/vacatures/d-27-nk-ak-10-phd-student-bacteriele-immuniteit/)** — LUMC — Cell and Chemical Biology — deadline 08/01/2027 (**7 days left**)
+  Je hebt nog 13 dag(en) om te solliciteren Nieuwe bacteriële verdedigingsmechanismen ontdekken en begrijpen hoe bacteriën zich beschermen tegen virussen.
+- **[6/10] [Unravelling intracellular lipid trafficking in Alzheimer’s disease astrocytes.](https://www.academictransfer.com/en/jobs/366445/unravelling-intracellular-lipid-trafficking-in-alzheimers-disease-astrocytes/)** — Amsterdam UMC — deadline 08/01/2027 (**7 days left**)
+  Research in our lab has shown that genetic risk factors for Alzheimer’s disease, including APOE and CLU, cause fats to accumulate inside astrocytes.
+- **[6/10] [Vacature Geodata-analist Ecologie (32 – 40 uur)](https://greenjobs.nl/vacature/vacature-geodata-analist-ecologie-32-40-uur-uf)** — BoerenNatuur — deadline 08/01/2027 (**7 days left**)
+  Vacature Geodata-analist Ecologie (32 – 40 uur) Ben jij de verbinder tussen ecologen, gebiedscoördinatoren, collectieven en geodata? Bouw jij vanaf de grond mee aan ons gloednieuwe DataLab? Hou jij van pionieren en…
 
 Full list: https://erezu1.github.io/efrat_jobs/
